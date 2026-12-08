@@ -9,7 +9,22 @@ import org.example.service.UserService;
 import java.io.IOException;
 import java.util.List;
 
-/**
+/** Apache Tomcat is a Servlet Container (also called a Web Container).
+ * Think of it this way:
+ * - Servlet = Java component that handles HTTP requests. A Servlet in Java is a server-side Java component that handles HTTP requests from clients (usually browsers or frontend applications) and sends HTTP responses back.
+ *   In simple words: A Servlet acts as a middleman between the client and the server-side Java application. A Servlet cannot run independently like a normal Java main() application. It needs a Servlet Container, such as Apache Tomcat.
+ * - Servlet Container = Environment that manages and runs Servlets.
+ * - Tomcat = An implementation of a Servlet Container.
+ *
+ * The container is responsible for:
+ * - Creating Servlet objects.
+ * - Managing their lifecycle.
+ * - Mapping URLs to Servlets.
+ * - Receiving HTTP requests.
+ * - Passing requests to the appropriate Servlet.
+ * - Sending responses back to clients.
+ * - Managing Servlet-related threading.
+ *
  * Unlike spring boot we do not have embedded tomcat server, we have to use external tomcat server to run the application and listen to given port to listen to incoming requests.
  * Tomcat create and manage the object of the servlet UserServlet, we do not need to create and manage.
  * 1 servlet handle GET, POST, PUT, PATCH, DELETE of one request.
