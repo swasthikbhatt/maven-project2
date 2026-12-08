@@ -18,7 +18,11 @@
             <groupId>jakarta.servlet</groupId>
             <artifactId>jakarta.servlet-api</artifactId>
             <version>6.1.0</version>
-            <scope>provided</scope>
+            <scope>provided</scope> <!-- Only I need this library for compile but in artifact/package/war file don't include jakarta.servlet jar file as when we deploy in tomcat, tomcat already has jakarta.servlet -->
         </dependency>
     </dependencies>
+    <!-- If we do not give the finalName then war name will be based on artifactId and version -->
+    <build>
+        <finalName>servlet-crud-app</finalName>
+    </build>
 </project>
