@@ -30,6 +30,18 @@ import java.util.List;
  * 1 servlet handle GET, POST, PUT, PATCH, DELETE of one request.
  *
  *
+ * Now suppose you create a Spring Boot application and add this dependency:
+ * <dependency>
+ *     <groupId>org.springframework.boot</groupId>
+ *     <artifactId>spring-boot-starter-web</artifactId>
+ * </dependency>
+ * What happens?
+ * - Spring Boot brings the embedded Tomcat dependency by default.
+ * - You write your controllers and business logic.
+ * - You run your main() method.
+ * - Spring Boot starts the embedded Tomcat server automatically.
+ * - Your application starts accepting HTTP requests.
+ *
  * Tomcat lifecycle
  * init    - (just like postconstruct)
  * service - like doPost(), doGet(), doPut(), doDelete()
